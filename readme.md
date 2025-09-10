@@ -7,16 +7,16 @@
 
 ### Installation and execution
 ```bash
-git clone https://github.com/MariAngelesm/Java_advanced_route.git
-cd Java_advanced_route
+git clone https://github.com/MariAngelesm/codeup-academico-mmarmol.git
+cd codeup-academico-mmarmol
 mvn compile
-mvn exec:java -Dexec.mainClass=“com.codeup.academico.Academico”
+mvn exec:java -Dexec.mainClass=“com.codeup.academico.App”
 ```
 ### Initial structure
 ```
 src/main/java/com/codeup/academico
  ├─ domain
  ├─ ui/console
- └─ Acamedico.java
+ └─ App.java
 ```
 
